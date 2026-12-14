@@ -1,0 +1,13 @@
+OUMAR IPHONE – application installable (iPhone et Android)
+
+1. Mettre le site en ligne (HTTPS obligatoire pour l’installation)
+   - Le plus simple : ouvrez app.netlify.com/drop, puis glissez-y ce dossier décompressé.
+   - Autres choix : Vercel, GitHub Pages, ou l’hébergement de votre propre nom de domaine.
+   - Gardez tous les fichiers ensemble : index.html, manifest.webmanifest, sw.js et le dossier icons.
+
+2. Renseigner le numéro WhatsApp
+   - Ouvrez index.html, cherchez WA_NUMBER et mettez le numéro avec l’indicatif, sans le +. Exemple : 2250700000000.
+
+3. Installer sur un téléphone
+   - iPhone : ouvrez l’adresse dans Safari, touchez Partager, puis « Sur l’écran d’accueil ».
+   - Android : ouvrez l’adresse dans Chrome, puis menu ⋮ > « Installer l’application ».
